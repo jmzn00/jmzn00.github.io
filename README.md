@@ -1,3 +1,3 @@
 # jmzn00.github.io
 
-[Portfolio and editor development notes](https://jmzn00.github.io/)
+[Project portfolio](https://jmzn00.github.io/)
