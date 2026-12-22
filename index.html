@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>jmzn00 · Projects</title>
+<link rel="stylesheet" href="base.css">
+<header><a class="logo" href="#"><b>&lt;/&gt;</b> jmzn00</a><nav><a href="#projects">Projects</a><a href="progress.html">In Progress</a><a class="btn" href="https://github.com/jmzn00">GitHub</a></nav></header>
+<main><div class="hero"><h1>jmzn00<em>.</em></h1><p>I build game engines, experiment with graphics, and make tools for creating worlds.</p><a class="btn primary" href="#projects">Explore projects</a></div>
+<section id="projects"><div class="line"><h2>Featured projects</h2><nav><button id="all" aria-expanded="false">All repositories (17)</button></nav></div>
+<div class="cards">
+<a class="project" href="https://github.com/jmzn00/Eng"><img class="art" src="art0.svg" alt=""><article><h3>Eng</h3><p>My C++ game engine and scene editor, with a new focus on level design.</p></article></a>
+<a class="project" href="https://github.com/jmzn00/LearnOpenGL"><img class="art" src="art1.svg" alt=""><article><h3>LearnOpenGL</h3><p>My experiments with real-time rendering and the OpenGL graphics pipeline.</p></article></a>
+<a class="project" href="https://github.com/jmzn00/EngNet"><img class="art" src="art2.svg" alt=""><article><h3>EngNet</h3><p>Exploring the networking side of engine development.</p></article></a>
+</div><div id="archive" hidden><input id="query" type="search" aria-label="Search repositories" placeholder="Search repositories…"><div id="list"></div></div></section>
+</main>
+<footer>jmzn00<a href="https://github.com/jmzn00?tab=repositories">GitHub repositories</a></footer>
+<script>
+const $=id=>document.getElementById(id), names=["BlackDeath","DK2","DanceGame","Eng","EngNet","FishNetProject","HalfLifeClone","HivePiscine2025","LGP_FTest","LearnOpenGL","Movement","MovmentSystem","Multiplayer_test","PlatformerLGP","deathkrew","jEngine","nvim-config"];
+function render(){let q=$('query').value.toLowerCase();$('list').replaceChildren();for(let n of names.filter(n=>n.toLowerCase().includes(q))){let a=document.createElement('a');a.textContent=n;a.href='https://github.com/jmzn00/'+n;$('list').append(a)}if(!$('list').children.length)$('list').textContent='No matching repositories.'}
+$('query').oninput=render;render();
+$('all').onclick=()=>{let a=$('archive');a.hidden=!a.hidden;$('all').setAttribute('aria-expanded',!a.hidden);$('all').textContent=a.hidden?'All repositories (17)':'Hide repositories';if(!a.hidden)$('query').focus()}
+</script></html>
